@@ -5,24 +5,24 @@ class LiveServe < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/NguyenTruong354/live-serve/releases/download/v0.4.3/live-serve-v0.4.3-aarch64-apple-darwin.tar.gz"
-      sha256 "cb2af4d036d8bf30eac3e0f9fe6cfedfde398a1339f0c98b2552486fca3556ea"
+      url "https://github.com/NguyenTruong354/live-serve/releases/download/v0.5.0/live-serve-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "2c031738a9220fe7743afb7550d3743a49b8f4a5cb042ce1a2f4a4bf7a829743"
     end
     on_intel do
-      url "https://github.com/NguyenTruong354/live-serve/releases/download/v0.4.3/live-serve-v0.4.3-x86_64-apple-darwin.tar.gz"
-      sha256 "35017d18ab6a65786d244f79cdc8fa92922a1ccad31287ff38cf8b85f03a2dbc"
+      url "https://github.com/NguyenTruong354/live-serve/releases/download/v0.5.0/live-serve-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "3daccd65ed101088778035d972104ab778596cbb1d49f50f853889f911b3d0aa"
     end
   end
 
   # Static (musl) binaries: they run on any distribution, old glibc included.
   on_linux do
     on_arm do
-      url "https://github.com/NguyenTruong354/live-serve/releases/download/v0.4.3/live-serve-v0.4.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5252fb41d33bad4c5d0441ab40dd9b1fd803748cd8ca569170c09953af3b099a"
+      url "https://github.com/NguyenTruong354/live-serve/releases/download/v0.5.0/live-serve-v0.5.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "00d651f8eec1efdb2b5a3441668deb9385c7ff3081f48a918bdec97621b1d837"
     end
     on_intel do
-      url "https://github.com/NguyenTruong354/live-serve/releases/download/v0.4.3/live-serve-v0.4.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "0872effd0f71cf77f6eaf9588a2c053a8000d980985cb2c71697f467ee06fe54"
+      url "https://github.com/NguyenTruong354/live-serve/releases/download/v0.5.0/live-serve-v0.5.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "4577ae3ae57256d485a4475b804444fce077b24c65822e53278dec18b26d6cf5"
     end
   end
 
